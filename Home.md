@@ -26,11 +26,11 @@ Style<br>
 JavaScript<br>
    &nbsp;&nbsp;&nbsp;filesave initialization<br>
    &nbsp;&nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to web elements<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to option tag<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to option tag id<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;filesave update<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to web elements<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag id<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;filesave update<br>
    &nbsp;&nbsp;&nbsp;Dynamically insert div and assign values<br> 
    &nbsp;&nbsp;&nbsp;Pop Up <br>
   &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br>
