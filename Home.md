@@ -13,17 +13,17 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 The document is used to make minutes of meetings by inputting data accordingly
 <br><br><hr>
 <b>FILE DOCUMENTATION</b><hr>
-Style<br>
+<u>Style</u><br>
    &nbsp;&nbsp;&nbsp;Body<br>
    &nbsp;&nbsp;&nbsp;Chat Box<br> 
    &nbsp;&nbsp;&nbsp;Text Input<br>
    &nbsp;&nbsp;&nbsp;Pop Up <br>
-   &nbsp;&nbsp;&nbsp;Input Text Area and Button<br>  
+   &nbsp;&nbsp;&nbsp;Input Text Area and Button 
    &nbsp;&nbsp;&nbsp;Top Bar<br>
    &nbsp;&nbsp;&nbsp;Name<br>
    &nbsp;&nbsp;&nbsp;Animation for the Chat Box<br>
 
-JavaScript<br>
+<u>JavaScript</u><br>
    &nbsp;&nbsp;&nbsp;filesave initialization<br>
    &nbsp;&nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
@@ -35,8 +35,6 @@ JavaScript<br>
    &nbsp;&nbsp;&nbsp;Pop Up <br>
   &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br>
 
-Body<br>
-
-Body
-<br><br><hr><b>About Me</b><hr>
+<u>Body</u><br>
+<br><hr><b>About Me</b><hr>
 I'm a self-taught Web developer. I am planning to include automatic scrolling down and some more bug fixes to this website. I am also planning to improve the <option> tag using css.
