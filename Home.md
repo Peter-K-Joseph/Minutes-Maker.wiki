@@ -13,27 +13,47 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 The document is used to make minutes of meetings by inputting data accordingly
 <br><br><hr>
 <b>FILE DOCUMENTATION</b><hr>
-Style
-   Body
-   Chat Box 
-   Text Input
-   Pop Up 
-   Input Text Area and Button  
-   Top Bar
-   Name
-   Animation for the Chat Box
+Style<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Body<br>
 
-JavaScript
-   file save initialization
-   Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)
-      Var Assign
-      Assign var to web elements
-      Assign var to option tag
-      Assign var to option tag id
-      file save update
-   Dynamically insert div and assign values 
-   Pop Up 
-   Download Content/Minutes as .html
+   &nbsp;&nbsp;&nbsp;&nbsp;Chat Box <br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Text Input<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Pop Up<br>
+ 
+   &nbsp;&nbsp;&nbsp;&nbsp;Input Text Area and Button  <br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Top Bar<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Name<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Animation for the Chat Box
+<br>
+<br>
+
+JavaScript<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;file save initialization<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to web elements<br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag<br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag id<br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file save update<br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Dynamically insert div and assign values <br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Pop Up <br>
+
+   &nbsp;&nbsp;&nbsp;&nbsp;Download Content/Minutes as .html<br>
+
 
 Body
 <br><br><hr><b>About Me</b><hr>
