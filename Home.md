@@ -17,8 +17,8 @@ The document is used to make minutes of meetings by inputting data accordingly
    &nbsp;&nbsp;&nbsp;Body<br>
    &nbsp;&nbsp;&nbsp;Chat Box<br> 
    &nbsp;&nbsp;&nbsp;Text Input<br>
-   &nbsp;&nbsp;&nbsp;Pop Up <br>
-   &nbsp;&nbsp;&nbsp;Input Text Area and Button 
+   &nbsp;&nbsp;&nbsp;Pop Up<br>
+   &nbsp;&nbsp;&nbsp;Input Text Area and Button<br>
    &nbsp;&nbsp;&nbsp;Top Bar<br>
    &nbsp;&nbsp;&nbsp;Name<br>
    &nbsp;&nbsp;&nbsp;Animation for the Chat Box<br>
@@ -32,7 +32,7 @@ The document is used to make minutes of meetings by inputting data accordingly
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag id<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;filesave update<br>
    &nbsp;&nbsp;&nbsp;Dynamically insert div and assign values<br> 
-   &nbsp;&nbsp;&nbsp;Pop Up <br>
+   &nbsp;&nbsp;&nbsp;Pop Up<br>
   &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br>
 
 <u>Body</u><br>
