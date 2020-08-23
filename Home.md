@@ -11,8 +11,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <b>FILE INFORMATION</b><hr>
 
 The document is used to make minutes of meetings by inputting data accordingly
-<hr><br><br><hr>
-<b>FILE DOCUMENTATION</b></hr>
+<br><br><hr>
+<b>FILE DOCUMENTATION</b><hr>
 Style
    Body
    Chat Box 
