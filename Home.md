@@ -21,7 +21,7 @@ The document is used to make minutes of meetings by inputting data accordingly
    &nbsp;&nbsp;&nbsp;Input Text Area and Button<br>
    &nbsp;&nbsp;&nbsp;Top Bar<br>
    &nbsp;&nbsp;&nbsp;Name<br>
-   &nbsp;&nbsp;&nbsp;Animation for the Chat Box<br>
+   &nbsp;&nbsp;&nbsp;Animation for the Chat Box<br><br>
 
 <u>JavaScript</u><br>
    &nbsp;&nbsp;&nbsp;filesave initialization<br>
@@ -33,8 +33,7 @@ The document is used to make minutes of meetings by inputting data accordingly
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;filesave update<br>
    &nbsp;&nbsp;&nbsp;Dynamically insert div and assign values<br> 
    &nbsp;&nbsp;&nbsp;Pop Up<br>
-  &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br>
-
+  &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br><br>
 <u>Body</u><br>
 <br><hr><b>About Me</b><hr>
 I'm a self-taught Web developer. I am planning to include automatic scrolling down and some more bug fixes to this website. I am also planning to improve the <option> tag using css.
