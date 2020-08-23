@@ -14,26 +14,26 @@ The document is used to make minutes of meetings by inputting data accordingly
 <br><br><hr>
 <b>FILE DOCUMENTATION</b><hr>
 Style<br>
-   Body<br>
-   Chat Box<br> 
-   Text Input<br>
-   Pop Up <br>
-   Input Text Area and Button<br>  
-   Top Bar<br>
-   Name<br>
-   Animation for the Chat Box<br>
+   &nbsp;&nbsp;&nbsp;Body<br>
+   &nbsp;&nbsp;&nbsp;Chat Box<br> 
+   &nbsp;&nbsp;&nbsp;Text Input<br>
+   &nbsp;&nbsp;&nbsp;Pop Up <br>
+   &nbsp;&nbsp;&nbsp;Input Text Area and Button<br>  
+   &nbsp;&nbsp;&nbsp;Top Bar<br>
+   &nbsp;&nbsp;&nbsp;Name<br>
+   &nbsp;&nbsp;&nbsp;Animation for the Chat Box<br>
 
 JavaScript<br>
-   filesave initialization<br>
-   Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
-      Var Assign<br>
-      Assign var to web elements<br>
-      Assign var to option tag<br>
-      Assign var to option tag id<br>
-      filesave update<br>
-   Dynamically insert div and assign values<br> 
-   Pop Up <br>
-   Download Content/Minutes as .html<br>
+   &nbsp;&nbsp;&nbsp;filesave initialization<br>
+   &nbsp;&nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to web elements<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to option tag<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign var to option tag id<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;filesave update<br>
+   &nbsp;&nbsp;&nbsp;Dynamically insert div and assign values<br> 
+   &nbsp;&nbsp;&nbsp;Pop Up <br>
+  &nbsp;&nbsp;&nbsp; Download Content/Minutes as .html<br>
 
 Body<br>
 
