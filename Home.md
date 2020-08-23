@@ -36,23 +36,16 @@ JavaScript<br>
 
    &nbsp;&nbsp;&nbsp;&nbsp;file save initialization<br>
 
-   &nbsp;&nbsp;&nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
+   &nbsp;&nbsp;Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
 
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Var Assign<br>
-
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to web elements<br>
-
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag<br>
-
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assign var to option tag id<br>
-
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file save update<br>
-
-   &nbsp;&nbsp;&nbsp;&nbsp;Dynamically insert div and assign values <br>
-
-   &nbsp;&nbsp;&nbsp;&nbsp;Pop Up <br>
-
-   &nbsp;&nbsp;&nbsp;&nbsp;Download Content/Minutes as .html<br>
+      &nbsp;&nbsp;&nbsp;Var Assign<br>
+      &nbsp;&nbsp;&nbsp;Assign var to web elements<br>
+      &nbsp;&nbsp;&nbsp;Assign var to option tag<br>
+      &nbsp;&nbsp;&nbsp;Assign var to option tag id<br>
+      &nbsp;&nbsp;&nbsp;file save update<br>
+   &nbsp;&nbsp;Dynamically insert div and assign values <br>
+   &nbsp;&nbsp;Pop Up <br>
+   &nbsp;&nbsp;Download Content/Minutes as .html<br>
 
 
 Body
