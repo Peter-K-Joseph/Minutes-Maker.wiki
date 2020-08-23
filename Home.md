@@ -14,28 +14,28 @@ The document is used to make minutes of meetings by inputting data accordingly
 <br><br><hr>
 <b>FILE DOCUMENTATION</b><hr>
 Style<br>
-   Body
-   Chat Box 
-   Text Input
-   Pop Up 
-   Input Text Area and Button  
-   Top Bar
-   Name
-   Animation for the Chat Box
+   Body<br>
+   Chat Box<br> 
+   Text Input<br>
+   Pop Up <br>
+   Input Text Area and Button<br>  
+   Top Bar<br>
+   Name<br>
+   Animation for the Chat Box<br>
 
-JavaScript
-   filesave initialization
-   Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)
-      Var Assign
-      Assign var to web elements
-      Assign var to option tag
-      Assign var to option tag id
-      filesave update
-   Dynamically insert div and assign values 
-   Pop Up 
-   Download Content/Minutes as .html
+JavaScript<br>
+   filesave initialization<br>
+   Responsible for storing names of the participants and printing it on first chat (Variable Initialisation and value assignment)<br>
+      Var Assign<br>
+      Assign var to web elements<br>
+      Assign var to option tag<br>
+      Assign var to option tag id<br>
+      filesave update<br>
+   Dynamically insert div and assign values<br> 
+   Pop Up <br>
+   Download Content/Minutes as .html<br>
 
-Body
+Body<br>
 
 Body
 <br><br><hr><b>About Me</b><hr>
